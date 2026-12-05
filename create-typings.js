@@ -48,4 +48,14 @@ export const id: string | null;
   return typings
 }
 
+// Node.js can't detect the dynamically set vendor constants in index.js as
+// named exports for ES modules, so list them in a never-executed assignment.
+function createEsmExports () {
+  const constants = vendors.map(({ constant }) => `  ${constant}: null`)
+  return `0 && (module.exports = {\n${constants.join(',\n')}\n})`
+}
+
 fs.writeFileSync('./index.d.ts', createTypings())
+
+const index = fs.readFileSync('./index.js', 'utf8')
+fs.writeFileSync('./index.js', index.replace(/^0 && \(module\.exports = \{[^}]*\}\)$/m, createEsmExports()))

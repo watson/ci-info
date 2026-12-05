@@ -1234,6 +1234,29 @@ test('AWS Codebuild - PR', function (t) {
   t.end()
 })
 
+// Node.js detects the named exports of CommonJS modules since v12.20.0
+const [nodeMajor, nodeMinor] = process.versions.node.split('.').map(Number)
+const hasEsmNamedExports = nodeMajor > 12 || (nodeMajor === 12 && nodeMinor >= 20)
+
+test('ESM named exports', { skip: !hasEsmNamedExports }, function (t) {
+  const { spawnSync } = require('child_process')
+  const { pathToFileURL } = require('url')
+
+  const url = pathToFileURL(require.resolve('./')).href
+  const script = `import * as ci from '${url}'; console.log(JSON.stringify(Object.keys(ci)))`
+  const result = spawnSync(process.execPath, ['--input-type=module', '-e', script], { encoding: 'utf8' })
+
+  t.equal(result.status, 0, result.stderr)
+
+  const names = JSON.parse(result.stdout)
+  const expected = ['isCI', 'isPR', 'name', 'id'].concat(require('./')._vendors)
+  expected.forEach(function (name) {
+    t.ok(names.includes(name), 'import { ' + name + " } from 'ci-info'")
+  })
+
+  t.end()
+})
+
 function assertVendorConstants (expect, ci, t) {
   ci._vendors.forEach(function (constant) {
     const bool = constant === expect
