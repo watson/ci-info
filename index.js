@@ -49,6 +49,68 @@ exports.isCI = !!(
     false)
 )
 
+// The vendor constants are set dynamically, so Node.js can't detect them when
+// ci-info is imported from an ES module. This assignment never runs, but lets
+// Node.js see them, so `import { GITHUB_ACTIONS } from 'ci-info'` works.
+// The list is generated at pre-commit by running `node create-typings.js`.
+0 && (module.exports = {
+  AGOLA: null,
+  ALPIC: null,
+  APPCIRCLE: null,
+  APPVEYOR: null,
+  CODEBUILD: null,
+  AZURE_PIPELINES: null,
+  BAMBOO: null,
+  BITBUCKET: null,
+  BITRISE: null,
+  BUDDY: null,
+  BUILDKITE: null,
+  CAPAWESOME_CLOUD: null,
+  CIRCLE: null,
+  CIRRUS: null,
+  CLOUDFLARE_PAGES: null,
+  CLOUDFLARE_WORKERS: null,
+  CODEFRESH: null,
+  CODEMAGIC: null,
+  CODESHIP: null,
+  DRONE: null,
+  DSARI: null,
+  EARTHLY: null,
+  EAS: null,
+  GERRIT: null,
+  GITEA_ACTIONS: null,
+  GITHUB_ACTIONS: null,
+  GITLAB: null,
+  GOCD: null,
+  GOOGLE_CLOUD_BUILD: null,
+  HARNESS: null,
+  HEROKU: null,
+  HUDSON: null,
+  JENKINS: null,
+  LAYERCI: null,
+  MAGNUM: null,
+  NETLIFY: null,
+  NEVERCODE: null,
+  PROW: null,
+  RELEASEHUB: null,
+  RENDER: null,
+  RWX: null,
+  SAIL: null,
+  SCREWDRIVER: null,
+  SEMAPHORE: null,
+  SOURCEHUT: null,
+  STRIDER: null,
+  TASKCLUSTER: null,
+  TEAMCITY: null,
+  TRAVIS: null,
+  VELA: null,
+  VERCEL: null,
+  APPCENTER: null,
+  WOODPECKER: null,
+  XCODE_CLOUD: null,
+  XCODE_SERVER: null
+})
+
 function checkEnv (obj) {
   // "env": "CIRRUS"
   if (typeof obj === 'string') return !!env[obj]
