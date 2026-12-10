@@ -51,6 +51,7 @@ Officially supported CI servers:
 | [Cloudflare Pages](https://pages.cloudflare.com/)                               | `ci.CLOUDFLARE_PAGES`   | 🚫   |
 | [Cloudflare Workers](https://pages.cloudflare.com/)                             | `ci.CLOUDFLARE_WORKERS` | 🚫   |
 | [Codefresh](https://codefresh.io/)                                              | `ci.CODEFRESH`          | ✅   |
+| [Codemagic](https://codemagic.io/)                                              | `ci.CODEMAGIC`          | ✅   |
 | [Codeship](https://codeship.com)                                                | `ci.CODESHIP`           | 🚫   |
 | [Drone](https://drone.io)                                                       | `ci.DRONE`              | ✅   |
 | [dsari](https://github.com/rfinnie/dsari)                                       | `ci.DSARI`              | 🚫   |
@@ -86,6 +87,8 @@ Officially supported CI servers:
 | [Vercel](https://vercel.com/)                                                   | `ci.VERCEL`             | ✅   |
 | [Visual Studio App Center](https://appcenter.ms/)                               | `ci.APPCENTER`          | 🚫   |
 | [Woodpecker](https://woodpecker-ci.org/)                                        | `ci.WOODPECKER`         | ✅   |
+| [Xcode Cloud](https://developer.apple.com/xcode-cloud/)                         | `ci.XCODE_CLOUD`        | ✅   |
+| [Xcode Server](https://developer.apple.com/library/archive/documentation/IDEs/Conceptual/xcode_guide-continuous_integration/) | `ci.XCODE_SERVER` | 🚫   |
 
 ## API
 
