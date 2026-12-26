@@ -2,8 +2,22 @@
 
 const test = require('tape')
 const clearModule = require('clear-module')
+const fs = require('fs')
+const path = require('path')
+const vendors = require('./vendors.json')
 
 const isActualPR = process.env.GITHUB_EVENT_NAME === 'pull_request'
+
+test('README lists all supported CI tools', function (t) {
+  const readme = fs.readFileSync(path.join(__dirname, 'README.md'), 'utf8')
+  const documented = readme.split('\n')
+    .map(line => line.match(/^\|[^|]*\|\s*`ci\.(\w+)`\s*\|/))
+    .filter(Boolean)
+    .map(match => match[1])
+
+  t.deepEqual(documented.sort(), vendors.map(vendor => vendor.constant).sort())
+  t.end()
+})
 
 test('Known CI', function (t) {
   process.env.GITHUB_ACTIONS = 'true'
