@@ -72,6 +72,7 @@ export const LAYERCI: boolean;
 export const MAGNUM: boolean;
 export const NETLIFY: boolean;
 export const NEVERCODE: boolean;
+export const NX_CLOUD: boolean;
 export const PLATFORM_SH: boolean;
 export const PROW: boolean;
 export const RELEASEHUB: boolean;

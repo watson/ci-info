@@ -7,6 +7,7 @@
 - support flow.ci
 - support Acquia Pipelines
 - support Continua CI
+- support Nx Cloud
 
 ## v4.5.0
 

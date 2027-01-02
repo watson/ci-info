@@ -1267,6 +1267,46 @@ test('Vela - PR', function (t) {
   t.end()
 })
 
+test('Nx Cloud - PR', function (t) {
+  process.env.NX_CLOUD_CI = 'true'
+  process.env.NX_CLOUD_EVENT_NAME = 'pull_request'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, true)
+  t.equal(ci.name, 'Nx Cloud')
+  t.equal(ci.NX_CLOUD, true)
+  t.equal(ci.id, 'NX_CLOUD')
+  assertVendorConstants('NX_CLOUD', ci, t)
+
+  delete process.env.NX_CLOUD_CI
+  delete process.env.NX_CLOUD_EVENT_NAME
+
+  t.end()
+})
+
+test('Nx Cloud - Not PR', function (t) {
+  process.env.NX_CLOUD_CI = 'true'
+  process.env.NX_CLOUD_EVENT_NAME = 'push'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, false)
+  t.equal(ci.name, 'Nx Cloud')
+  t.equal(ci.NX_CLOUD, true)
+  t.equal(ci.id, 'NX_CLOUD')
+  assertVendorConstants('NX_CLOUD', ci, t)
+
+  delete process.env.NX_CLOUD_CI
+  delete process.env.NX_CLOUD_EVENT_NAME
+
+  t.end()
+})
+
 test('flow.ci - PR', function (t) {
   process.env.FLOWCI_JOB_BUILD_NUM = '1'
   process.env.FLOWCI_GIT_PR_NUMBER = '42'

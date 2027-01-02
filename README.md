@@ -74,6 +74,7 @@ Officially supported CI servers:
 | [Magnum CI](https://magnum-ci.com)                                              | `ci.MAGNUM`             | 🚫   |
 | [Netlify CI](https://www.netlify.com/)                                          | `ci.NETLIFY`            | ✅   |
 | [Nevercode](http://nevercode.io/)                                               | `ci.NEVERCODE`          | ✅   |
+| [Nx Cloud](https://nx.dev/nx-cloud)                                             | `ci.NX_CLOUD`           | ✅   |
 | [Platform.sh](https://platform.sh/)                                             | `ci.PLATFORM_SH`        | 🚫   |
 | [Prow](https://docs.prow.k8s.io/)                                               | `ci.PROW`               | 🚫   |
 | [ReleaseHub](https://releasehub.com/)                                           | `ci.RELEASEHUB`         | 🚫   |
