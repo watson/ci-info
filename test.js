@@ -527,6 +527,24 @@ test('Codefresh - Not PR', function (t) {
   t.end()
 })
 
+test('Continua CI', function (t) {
+  process.env['ContinuaCI.Version'] = '1.9.2.1737'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, null)
+  t.equal(ci.name, 'Continua CI')
+  t.equal(ci.CONTINUA_CI, true)
+  t.equal(ci.id, 'CONTINUA_CI')
+  assertVendorConstants('CONTINUA_CI', ci, t)
+
+  delete process.env['ContinuaCI.Version']
+
+  t.end()
+})
+
 test('LayerCI - PR', function (t) {
   process.env.LAYERCI = 'true'
   process.env.LAYERCI_PULL_REQUEST = 'https://link-to-pr/5'

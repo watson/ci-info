@@ -52,6 +52,7 @@ export const CLOUDFLARE_WORKERS: boolean;
 export const CODEFRESH: boolean;
 export const CODEMAGIC: boolean;
 export const CODESHIP: boolean;
+export const CONTINUA_CI: boolean;
 export const DRONE: boolean;
 export const DSARI: boolean;
 export const EARTHLY: boolean;

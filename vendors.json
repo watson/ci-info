@@ -139,6 +139,11 @@
     }
   },
   {
+    "name": "Continua CI",
+    "constant": "CONTINUA_CI",
+    "env": "ContinuaCI.Version"
+  },
+  {
     "name": "Drone",
     "constant": "DRONE",
     "env": "DRONE",

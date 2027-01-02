@@ -54,6 +54,7 @@ Officially supported CI servers:
 | [Codefresh](https://codefresh.io/)                                              | `ci.CODEFRESH`          | ✅   |
 | [Codemagic](https://codemagic.io/)                                              | `ci.CODEMAGIC`          | ✅   |
 | [Codeship](https://codeship.com)                                                | `ci.CODESHIP`           | 🚫   |
+| [Continua CI](https://www.finalbuilder.com/continua-ci)                         | `ci.CONTINUA_CI`        | 🚫   |
 | [Drone](https://drone.io)                                                       | `ci.DRONE`              | ✅   |
 | [dsari](https://github.com/rfinnie/dsari)                                       | `ci.DSARI`              | 🚫   |
 | [Earthly CI](https://earthly.dev/)                                              | `ci.EARTHLY`            | 🚫   |

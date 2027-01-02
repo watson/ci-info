@@ -6,6 +6,7 @@
 - support Platform.sh
 - support flow.ci
 - support Acquia Pipelines
+- support Continua CI
 
 ## v4.5.0
 
