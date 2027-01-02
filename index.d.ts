@@ -32,6 +32,7 @@ export const name: string | null;
 export const id: string | null;
 
 /* Vendor constants */
+export const ACQUIA_PIPELINES: boolean;
 export const AGOLA: boolean;
 export const ALPIC: boolean;
 export const APPCIRCLE: boolean;

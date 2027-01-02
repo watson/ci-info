@@ -113,6 +113,40 @@ test('Anonymous CI', function (t) {
   t.end()
 })
 
+test('Acquia Pipelines', function (t) {
+  process.env.PIPELINE_ENV = 'true'
+  process.env.PIPELINE_CLOUD_REALM = 'prod'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, null)
+  t.equal(ci.name, 'Acquia Pipelines')
+  t.equal(ci.ACQUIA_PIPELINES, true)
+  t.equal(ci.id, 'ACQUIA_PIPELINES')
+  assertVendorConstants('ACQUIA_PIPELINES', ci, t)
+
+  delete process.env.PIPELINE_ENV
+  delete process.env.PIPELINE_CLOUD_REALM
+
+  t.end()
+})
+
+test('Acquia Pipelines - only PIPELINE_ENV', function (t) {
+  process.env.PIPELINE_ENV = 'true'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.name, null)
+  t.equal(ci.ACQUIA_PIPELINES, false)
+
+  delete process.env.PIPELINE_ENV
+
+  t.end()
+})
+
 test('Alpic', function (t) {
   process.env.ALPIC_HOST = 'true'
 

@@ -5,6 +5,7 @@
 - support Bamboo PR
 - support Platform.sh
 - support flow.ci
+- support Acquia Pipelines
 
 ## v4.5.0
 

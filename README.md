@@ -34,6 +34,7 @@ Officially supported CI servers:
 
 | Name                                                                            | Constant                | isPR |
 | ------------------------------------------------------------------------------- | ----------------------- | ---- |
+| [Acquia Pipelines](https://docs.acquia.com/pipelines)                           | `ci.ACQUIA_PIPELINES`   | 🚫   |
 | [Agola CI](https://agola.io/)                                                   | `ci.AGOLA`              | ✅   |
 | [Alpic](https://alpic.ai/)                                                      | `ci.ALPIC`              | 🚫   |
 | [Appcircle](https://appcircle.io/)                                              | `ci.APPCIRCLE`          | ✅   |

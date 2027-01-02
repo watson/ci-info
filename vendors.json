@@ -1,5 +1,13 @@
 [
   {
+    "name": "Acquia Pipelines",
+    "constant": "ACQUIA_PIPELINES",
+    "env": [
+      "PIPELINE_ENV",
+      "PIPELINE_CLOUD_REALM"
+    ]
+  },
+  {
     "name": "Agola CI",
     "constant": "AGOLA",
     "env": "AGOLA_GIT_REF",
