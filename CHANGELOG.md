@@ -2,12 +2,12 @@
 
 ## Unreleased
 
-- support Bamboo PR
-- support Platform.sh
-- support flow.ci
-- support Acquia Pipelines
-- support Continua CI
-- support Nx Cloud
+- support Bamboo PR [772b30a](https://github.com/watson/ci-info/commit/772b30a)
+- support Platform.sh [c30f8df](https://github.com/watson/ci-info/commit/c30f8df)
+- support flow.ci [b8d3b94](https://github.com/watson/ci-info/commit/b8d3b94)
+- support Acquia Pipelines [dfaf599](https://github.com/watson/ci-info/commit/dfaf599)
+- support Continua CI [5f66dda](https://github.com/watson/ci-info/commit/5f66dda)
+- support Nx Cloud [18b44d6](https://github.com/watson/ci-info/commit/18b44d6)
 
 ## v4.5.0
 
