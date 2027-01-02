@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- support Bamboo PR
+
 ## v4.5.0
 
 - support Capawesome Cloud [f8a1427](https://github.com/watson/ci-info/commit/f8a1427)

@@ -40,7 +40,7 @@ Officially supported CI servers:
 | [AppVeyor](http://www.appveyor.com)                                             | `ci.APPVEYOR`           | ✅   |
 | [AWS CodeBuild](https://aws.amazon.com/codebuild/)                              | `ci.CODEBUILD`          | ✅   |
 | [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) | `ci.AZURE_PIPELINES`    | ✅   |
-| [Bamboo](https://www.atlassian.com/software/bamboo) by Atlassian                | `ci.BAMBOO`             | 🚫   |
+| [Bamboo](https://www.atlassian.com/software/bamboo) by Atlassian                | `ci.BAMBOO`             | ✅   |
 | [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines)         | `ci.BITBUCKET`          | ✅   |
 | [Bitrise](https://www.bitrise.io/)                                              | `ci.BITRISE`            | ✅   |
 | [Buddy](https://buddy.works/)                                                   | `ci.BUDDY`              | ✅   |

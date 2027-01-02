@@ -207,6 +207,44 @@ test('Azure Pipelines - Not PR', function (t) {
   t.end()
 })
 
+test('Bamboo - PR', function (t) {
+  process.env.bamboo_planKey = 'PROJ-PLAN'
+  process.env.bamboo_repository_pr_key = '42'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, true)
+  t.equal(ci.name, 'Bamboo')
+  t.equal(ci.BAMBOO, true)
+  t.equal(ci.id, 'BAMBOO')
+  assertVendorConstants('BAMBOO', ci, t)
+
+  delete process.env.bamboo_planKey
+  delete process.env.bamboo_repository_pr_key
+
+  t.end()
+})
+
+test('Bamboo - Not PR', function (t) {
+  process.env.bamboo_planKey = 'PROJ-PLAN'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, false)
+  t.equal(ci.name, 'Bamboo')
+  t.equal(ci.BAMBOO, true)
+  t.equal(ci.id, 'BAMBOO')
+  assertVendorConstants('BAMBOO', ci, t)
+
+  delete process.env.bamboo_planKey
+
+  t.end()
+})
+
 test('Bitbucket Pipelines - PR', function (t) {
   process.env.BITBUCKET_COMMIT = 'true'
   process.env.BITBUCKET_PR_ID = '42'

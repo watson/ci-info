@@ -49,7 +49,8 @@
   {
     "name": "Bamboo",
     "constant": "BAMBOO",
-    "env": "bamboo_planKey"
+    "env": "bamboo_planKey",
+    "pr": "bamboo_repository_pr_key"
   },
   {
     "name": "Bitbucket Pipelines",
