@@ -4,6 +4,7 @@
 
 - support Bamboo PR
 - support Platform.sh
+- support flow.ci
 
 ## v4.5.0
 

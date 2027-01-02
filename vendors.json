@@ -154,6 +154,12 @@
     "env": "EAS_BUILD"
   },
   {
+    "name": "flow.ci",
+    "constant": "FLOWCI",
+    "env": "FLOWCI_JOB_BUILD_NUM",
+    "pr": "FLOWCI_GIT_PR_NUMBER"
+  },
+  {
     "name": "Gerrit",
     "constant": "GERRIT",
     "env": "GERRIT_PROJECT"

@@ -1215,6 +1215,44 @@ test('Vela - PR', function (t) {
   t.end()
 })
 
+test('flow.ci - PR', function (t) {
+  process.env.FLOWCI_JOB_BUILD_NUM = '1'
+  process.env.FLOWCI_GIT_PR_NUMBER = '42'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, true)
+  t.equal(ci.name, 'flow.ci')
+  t.equal(ci.FLOWCI, true)
+  t.equal(ci.id, 'FLOWCI')
+  assertVendorConstants('FLOWCI', ci, t)
+
+  delete process.env.FLOWCI_JOB_BUILD_NUM
+  delete process.env.FLOWCI_GIT_PR_NUMBER
+
+  t.end()
+})
+
+test('flow.ci - Not PR', function (t) {
+  process.env.FLOWCI_JOB_BUILD_NUM = '1'
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, false)
+  t.equal(ci.name, 'flow.ci')
+  t.equal(ci.FLOWCI, true)
+  t.equal(ci.id, 'FLOWCI')
+  assertVendorConstants('FLOWCI', ci, t)
+
+  delete process.env.FLOWCI_JOB_BUILD_NUM
+
+  t.end()
+})
+
 test('Platform.sh', function (t) {
   process.env.PLATFORM_APPLICATION = 'eyJuYW1lIjoiYXBwIn0='
 

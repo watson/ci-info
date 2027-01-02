@@ -57,6 +57,7 @@ Officially supported CI servers:
 | [dsari](https://github.com/rfinnie/dsari)                                       | `ci.DSARI`              | 🚫   |
 | [Earthly CI](https://earthly.dev/)                                              | `ci.EARTHLY`            | 🚫   |
 | [Expo Application Services](https://expo.dev/eas)                               | `ci.EAS`                | 🚫   |
+| [flow.ci](https://flowci.github.io/)                                            | `ci.FLOWCI`             | ✅   |
 | [Gerrit CI](https://www.gerritcodereview.com)                                   | `ci.GERRIT`             | 🚫   |
 | [GitHub Actions](https://github.com/features/actions/)                          | `ci.GITHUB_ACTIONS`     | ✅   |
 | [GitLab CI](https://about.gitlab.com/gitlab-ci/)                                | `ci.GITLAB`             | ✅   |

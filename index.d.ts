@@ -55,6 +55,7 @@ export const DRONE: boolean;
 export const DSARI: boolean;
 export const EARTHLY: boolean;
 export const EAS: boolean;
+export const FLOWCI: boolean;
 export const GERRIT: boolean;
 export const GITEA_ACTIONS: boolean;
 export const GITHUB_ACTIONS: boolean;
