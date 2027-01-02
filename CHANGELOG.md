@@ -3,6 +3,7 @@
 ## Unreleased
 
 - support Bamboo PR
+- support Platform.sh
 
 ## v4.5.0
 

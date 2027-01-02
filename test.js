@@ -1215,6 +1215,24 @@ test('Vela - PR', function (t) {
   t.end()
 })
 
+test('Platform.sh', function (t) {
+  process.env.PLATFORM_APPLICATION = 'eyJuYW1lIjoiYXBwIn0='
+
+  clearModule('./')
+  const ci = require('./')
+
+  t.equal(ci.isCI, true)
+  t.equal(ci.isPR, null)
+  t.equal(ci.name, 'Platform.sh')
+  t.equal(ci.PLATFORM_SH, true)
+  t.equal(ci.id, 'PLATFORM_SH')
+  assertVendorConstants('PLATFORM_SH', ci, t)
+
+  delete process.env.PLATFORM_APPLICATION
+
+  t.end()
+})
+
 test('Prow', function (t) {
   process.env.PROW_JOB_ID = '123'
 

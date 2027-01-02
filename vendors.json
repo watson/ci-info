@@ -249,6 +249,11 @@
     }
   },
   {
+    "name": "Platform.sh",
+    "constant": "PLATFORM_SH",
+    "env": "PLATFORM_APPLICATION"
+  },
+  {
     "name": "Prow",
     "constant": "PROW",
     "env": "PROW_JOB_ID"
