@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v4.6.0
 
 - support Bamboo PR [772b30a](https://github.com/watson/ci-info/commit/772b30a)
 - support Platform.sh [c30f8df](https://github.com/watson/ci-info/commit/c30f8df)
