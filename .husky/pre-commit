@@ -1,4 +1,5 @@
 npm run build
 
 git add index.d.ts
+git add index.js
 git add vendors.json
